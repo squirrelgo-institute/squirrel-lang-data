@@ -135,7 +135,3 @@ Every change goes through a pull request. See `AGENTS.md` and
   says what's in flight and on hold across all three repos. Its
   [`docs/FUTURE-WORK.md`](https://github.com/squirelworks/LanguageStudentDesk/blob/main/docs/FUTURE-WORK.md)
   has the suggested order for what's next, known caveats and risks.
-
-## Provenance
-
-This repository was copied from [squirelworks/squirrel-lang-data](https://github.com/squirelworks/squirrel-lang-data) at `613e4e6a280e6e11997ae0a2bf4f8d241abc6d47` on 2026-12-05. Older history lives there.

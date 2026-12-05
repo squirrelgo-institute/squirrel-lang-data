@@ -1,0 +1,171 @@
+{"schema": "meaning@1", "notes": ["Written for this project."]}
+{"id": "i", "kind": "content", "en": ["I", "me", "my", "mine", "myself", "I'm"], "group": "People"}
+{"id": "you", "kind": "content", "en": ["you", "your", "yours", "you're"], "group": "People"}
+{"id": "he", "kind": "content", "en": ["he", "him", "his", "she", "her"], "group": "People"}
+{"id": "we", "kind": "content", "en": ["we", "us", "our", "we're"], "group": "People"}
+{"id": "they", "kind": "content", "en": ["they", "them", "their", "theirs"], "group": "People"}
+{"id": "child", "kind": "content", "en": ["child", "kid"], "group": "People"}
+{"id": "friend", "kind": "content", "en": ["friend"], "group": "People"}
+{"id": "student", "kind": "content", "en": ["student", "pupil"], "group": "People"}
+{"id": "officer", "kind": "content", "en": ["officer"], "group": "People"}
+{"id": "captain", "kind": "content", "en": ["captain"], "group": "People"}
+{"id": "tanaka", "kind": "content", "en": ["Tanaka"], "group": "Names and places"}
+{"id": "minjun", "kind": "content", "en": ["Minjun"], "group": "Names and places"}
+{"id": "anna", "kind": "content", "en": ["Anna"], "group": "Names and places"}
+{"id": "ravi", "kind": "content", "en": ["Ravi"], "group": "Names and places"}
+{"id": "sami", "kind": "content", "en": ["Sami"], "group": "Names and places"}
+{"id": "wang-ming", "kind": "content", "en": ["Wang Ming"], "group": "Names and places"}
+{"id": "tokyo", "kind": "content", "en": ["Tokyo"], "group": "Names and places"}
+{"id": "moscow", "kind": "content", "en": ["Moscow"], "group": "Names and places"}
+{"id": "cairo", "kind": "content", "en": ["Cairo"], "group": "Names and places"}
+{"id": "beijing", "kind": "content", "en": ["Beijing"], "group": "Names and places"}
+{"id": "egypt", "kind": "content", "en": ["Egypt"], "group": "Names and places"}
+{"id": "english", "kind": "content", "en": ["English"], "group": "Languages"}
+{"id": "korean", "kind": "content", "en": ["Korean"], "group": "Languages"}
+{"id": "chinese", "kind": "content", "en": ["Chinese", "Mandarin"], "group": "Languages"}
+{"id": "arabic", "kind": "content", "en": ["Arabic"], "group": "Languages"}
+{"id": "hindi", "kind": "content", "en": ["Hindi"], "group": "Languages"}
+{"id": "klingon", "kind": "content", "en": ["Klingon"], "group": "Languages"}
+{"id": "what", "kind": "content", "en": ["what", "which"], "group": "Questions and pointing"}
+{"id": "where", "kind": "content", "en": ["where"], "group": "Questions and pointing"}
+{"id": "who", "kind": "content", "en": ["who"], "group": "Questions and pointing"}
+{"id": "how-much", "kind": "content", "en": ["how much", "how many"], "group": "Questions and pointing"}
+{"id": "this", "kind": "content", "en": ["this", "it", "these"], "group": "Questions and pointing"}
+{"id": "book", "kind": "content", "en": ["book"], "group": "Things"}
+{"id": "cat", "kind": "content", "en": ["cat"], "group": "Things"}
+{"id": "water", "kind": "content", "en": ["water"], "group": "Things"}
+{"id": "tea", "kind": "content", "en": ["tea"], "group": "Things"}
+{"id": "coffee", "kind": "content", "en": ["coffee"], "group": "Things"}
+{"id": "sushi", "kind": "content", "en": ["sushi"], "group": "Things"}
+{"id": "rice", "kind": "content", "en": ["rice"], "group": "Things"}
+{"id": "food", "kind": "content", "en": ["food", "meal"], "group": "Things"}
+{"id": "lunch", "kind": "content", "en": ["lunch"], "group": "Things"}
+{"id": "bill", "kind": "content", "en": ["bill", "check"], "group": "Things"}
+{"id": "name", "kind": "content", "en": ["name", "called", "call"], "group": "Things"}
+{"id": "head", "kind": "content", "en": ["head"], "group": "Things"}
+{"id": "car", "kind": "content", "en": ["car"], "group": "Things"}
+{"id": "ship", "kind": "content", "en": ["ship", "vessel"], "group": "Things"}
+{"id": "table", "kind": "content", "en": ["table"], "group": "Things"}
+{"id": "train", "kind": "content", "en": ["train"], "group": "Things"}
+{"id": "bus", "kind": "content", "en": ["bus"], "group": "Things"}
+{"id": "station", "kind": "content", "en": ["station"], "group": "Places"}
+{"id": "toilet", "kind": "content", "en": ["toilet", "restroom", "bathroom", "lavatory"], "group": "Places"}
+{"id": "hotel", "kind": "content", "en": ["hotel"], "group": "Places"}
+{"id": "school", "kind": "content", "en": ["school"], "group": "Places"}
+{"id": "home", "kind": "content", "en": ["home", "house"], "group": "Places"}
+{"id": "house", "kind": "content", "en": ["house", "home"], "group": "Places"}
+{"id": "restaurant", "kind": "content", "en": ["restaurant"], "group": "Places"}
+{"id": "today", "kind": "content", "en": ["today"], "group": "Time and weather"}
+{"id": "yesterday", "kind": "content", "en": ["yesterday"], "group": "Time and weather"}
+{"id": "now", "kind": "content", "en": ["now"], "group": "Time and weather"}
+{"id": "morning", "kind": "content", "en": ["morning"], "group": "Time and weather"}
+{"id": "moment", "kind": "content", "en": ["a moment", "a minute", "a second", "a little", "a bit", "moment", "minute", "second"], "group": "Time and weather"}
+{"id": "time", "kind": "content", "en": ["time", "hour", "o'clock"], "group": "Time and weather"}
+{"id": "monday", "kind": "content", "en": ["Monday"], "group": "Time and weather"}
+{"id": "weather", "kind": "content", "en": ["weather"], "group": "Time and weather"}
+{"id": "rain", "kind": "content", "en": ["rain"], "group": "Time and weather"}
+{"id": "speak", "kind": "content", "en": ["speak", "talk", "say"], "group": "Doing"}
+{"id": "understand", "kind": "content", "en": ["understand", "understood", "follow"], "group": "Doing"}
+{"id": "know", "kind": "content", "en": ["know", "knew"], "group": "Doing"}
+{"id": "drink", "kind": "content", "en": ["drink", "drank"], "group": "Doing"}
+{"id": "eat", "kind": "content", "en": ["eat", "ate", "have", "had"], "group": "Doing"}
+{"id": "go", "kind": "content", "en": ["go", "went", "head"], "group": "Doing"}
+{"id": "come", "kind": "content", "en": ["come", "came"], "group": "Doing"}
+{"id": "want", "kind": "content", "en": ["want", "would like", "wish"], "group": "Doing"}
+{"id": "like", "kind": "content", "en": ["like", "love", "fond"], "group": "Doing"}
+{"id": "love", "kind": "content", "en": ["love"], "group": "Doing"}
+{"id": "live", "kind": "content", "en": ["live", "stay"], "group": "Doing"}
+{"id": "see", "kind": "content", "en": ["see", "saw", "look at"], "group": "Doing"}
+{"id": "meet", "kind": "content", "en": ["meet", "met", "see", "saw"], "group": "Doing"}
+{"id": "study", "kind": "content", "en": ["study", "learn"], "group": "Doing"}
+{"id": "read", "kind": "content", "en": ["read"], "group": "Doing"}
+{"id": "give", "kind": "content", "en": ["give", "gave"], "group": "Doing"}
+{"id": "sit", "kind": "content", "en": ["sit down", "sit", "take a seat"], "group": "Doing"}
+{"id": "wait", "kind": "content", "en": ["wait", "hold on"], "group": "Doing"}
+{"id": "sleep", "kind": "content", "en": ["sleep", "slept"], "group": "Doing"}
+{"id": "fight", "kind": "content", "en": ["fight", "fought", "battle"], "group": "Doing"}
+{"id": "cost", "kind": "content", "en": ["cost", "price"], "group": "Doing"}
+{"id": "have", "kind": "content", "en": ["have", "has", "got", "own"], "group": "Doing"}
+{"id": "exist", "kind": "content", "en": ["there is", "there are", "is", "are", "exists", "exist", "have"], "group": "Doing"}
+{"id": "none", "kind": "content", "en": ["there is no", "no", "none", "nothing", "not"], "group": "Doing"}
+{"id": "hurt", "kind": "content", "en": ["hurt", "ache", "pain"], "group": "Doing"}
+{"id": "let-us", "kind": "content", "en": ["let us", "let's"], "group": "Doing"}
+{"id": "hot", "kind": "content", "en": ["hot", "warm"], "group": "Describing"}
+{"id": "cold", "kind": "content", "en": ["cold", "chilly"], "group": "Describing"}
+{"id": "big", "kind": "content", "en": ["big", "large"], "group": "Describing"}
+{"id": "new", "kind": "content", "en": ["new"], "group": "Describing"}
+{"id": "good", "kind": "content", "en": ["good", "nice", "fine", "great"], "group": "Describing"}
+{"id": "delicious", "kind": "content", "en": ["delicious", "tasty", "good"], "group": "Describing"}
+{"id": "hungry", "kind": "content", "en": ["hungry"], "group": "Describing"}
+{"id": "very", "kind": "content", "en": ["very", "really", "so"], "group": "Describing"}
+{"id": "very-much", "kind": "content", "en": ["very much", "so much", "a lot", "much", "really"], "group": "Describing"}
+{"id": "not", "kind": "content", "en": ["not", "no", "never", "don't", "doesn't", "didn't", "isn't", "aren't", "wasn't", "can't", "won't"], "group": "Little words"}
+{"id": "please", "kind": "content", "en": ["please"], "group": "Little words"}
+{"id": "on", "kind": "content", "en": ["on", "on top of", "above"], "group": "Little words"}
+{"id": "from", "kind": "content", "en": ["from"], "group": "Little words"}
+{"id": "thanks", "kind": "content", "en": ["thank you", "thanks"], "group": "Set phrases"}
+{"id": "hello", "kind": "content", "en": ["hello", "hi", "what do you want"], "group": "Set phrases"}
+{"id": "success", "kind": "content", "en": ["success", "good luck"], "group": "Set phrases"}
+{"id": "nice-to-meet-you", "kind": "content", "en": ["nice to meet you", "pleased to meet you", "how do you do"], "group": "Set phrases"}
+{"id": "print", "kind": "content", "en": ["print", "show", "display"], "group": "Doing"}
+{"id": "start", "kind": "content", "en": ["start", "begin"], "group": "Doing"}
+{"id": "end", "kind": "content", "en": ["end", "stop", "finish"], "group": "Doing"}
+{"id": "repeat", "kind": "content", "en": ["repeat"], "group": "Doing"}
+{"id": "count", "kind": "content", "en": ["count"], "group": "Doing"}
+{"id": "set", "kind": "content", "en": ["set", "assign"], "group": "Doing"}
+{"id": "create", "kind": "content", "en": ["create", "make"], "group": "Doing"}
+{"id": "return", "kind": "content", "en": ["return"], "group": "Doing"}
+{"id": "load", "kind": "content", "en": ["load"], "group": "Doing"}
+{"id": "add", "kind": "content", "en": ["add", "increment"], "group": "Doing"}
+{"id": "sort", "kind": "content", "en": ["sort"], "group": "Doing"}
+{"id": "run", "kind": "content", "en": ["run", "execute"], "group": "Doing"}
+{"id": "loop", "kind": "content", "en": ["loop"], "group": "Code"}
+{"id": "value", "kind": "content", "en": ["value"], "group": "Code"}
+{"id": "variable", "kind": "content", "en": ["variable"], "group": "Code"}
+{"id": "data", "kind": "content", "en": ["data"], "group": "Code"}
+{"id": "list", "kind": "content", "en": ["list"], "group": "Code"}
+{"id": "program", "kind": "content", "en": ["program"], "group": "Code"}
+{"id": "screen", "kind": "content", "en": ["screen", "console"], "group": "Code"}
+{"id": "word", "kind": "content", "en": ["word"], "group": "Things"}
+{"id": "number", "kind": "content", "en": ["number"], "group": "Things"}
+{"id": "times", "kind": "content", "en": ["times"], "group": "Little words"}
+{"id": "one", "kind": "content", "en": ["one"], "group": "Numbers"}
+{"id": "three", "kind": "content", "en": ["three"], "group": "Numbers"}
+{"id": "ten", "kind": "content", "en": ["ten"], "group": "Numbers"}
+{"id": "@topic", "kind": "grammar", "label": "topic marker", "en": ["as for"], "group": "Grammar"}
+{"id": "@subject", "kind": "grammar", "label": "subject marker", "en": [], "group": "Grammar"}
+{"id": "@object", "kind": "grammar", "label": "object marker", "en": [], "group": "Grammar"}
+{"id": "@copula", "kind": "grammar", "label": "'to be'", "en": [], "group": "Grammar"}
+{"id": "@polite", "kind": "grammar", "label": "polite ending", "en": [], "group": "Grammar"}
+{"id": "@question", "kind": "grammar", "label": "question marker", "en": [], "group": "Grammar"}
+{"id": "@possessive", "kind": "grammar", "label": "possessive", "en": ["of", "'s"], "group": "Grammar"}
+{"id": "@of", "kind": "grammar", "label": "linking 'of'", "en": ["of"], "group": "Grammar"}
+{"id": "@place", "kind": "grammar", "label": "place", "en": ["in", "at", "on"], "group": "Grammar"}
+{"id": "@direction", "kind": "grammar", "label": "direction", "en": ["to", "toward", "into"], "group": "Grammar"}
+{"id": "@means", "kind": "grammar", "label": "by means of", "en": ["by", "on", "with"], "group": "Grammar"}
+{"id": "@past", "kind": "grammar", "label": "past tense", "en": [], "group": "Grammar"}
+{"id": "@present", "kind": "grammar", "label": "present tense", "en": [], "group": "Grammar"}
+{"id": "@ongoing", "kind": "grammar", "label": "ongoing action", "en": [], "group": "Grammar"}
+{"id": "@happen", "kind": "grammar", "label": "happening", "en": [], "group": "Grammar"}
+{"id": "@the", "kind": "grammar", "label": "definite article", "en": ["the"], "group": "Grammar"}
+{"id": "@one", "kind": "grammar", "label": "'a', one", "en": ["a", "an", "one"], "group": "Grammar"}
+{"id": "@partitive", "kind": "grammar", "label": "partitive: some (French du, Italian dell')", "en": ["some"], "group": "Grammar"}
+{"id": "@measure", "kind": "grammar", "label": "measure word", "en": [], "group": "Grammar"}
+{"id": "@degree", "kind": "grammar", "label": "degree", "en": ["very", "quite", "so"], "group": "Grammar"}
+{"id": "@possession", "kind": "grammar", "label": "possession: 'by me'", "en": [], "group": "Grammar"}
+{"id": "@language", "kind": "grammar", "label": "language", "en": ["language"], "group": "Grammar"}
+{"id": "@command", "kind": "grammar", "label": "command", "en": [], "group": "Grammar"}
+{"id": "@until", "kind": "grammar", "label": "until (the end of a range)", "en": ["to", "until", "till"], "group": "Grammar"}
+{"id": "@nominative", "kind": "grammar", "label": "nominative case: the subject", "en": [], "group": "Grammar"}
+{"id": "@genitive", "kind": "grammar", "label": "genitive case: of", "en": [], "group": "Grammar"}
+{"id": "@dative", "kind": "grammar", "label": "dative case: to, for", "en": [], "group": "Grammar"}
+{"id": "@accusative", "kind": "grammar", "label": "accusative case: the object", "en": [], "group": "Grammar"}
+{"id": "@ablative", "kind": "grammar", "label": "ablative case: by, with, from, in", "en": [], "group": "Grammar"}
+{"id": "@vocative", "kind": "grammar", "label": "vocative case: calling someone", "en": [], "group": "Grammar"}
+{"id": "@plural", "kind": "grammar", "label": "plural", "en": [], "group": "Grammar"}
+{"id": "@masculine", "kind": "grammar", "label": "masculine gender", "en": [], "group": "Grammar"}
+{"id": "@feminine", "kind": "grammar", "label": "feminine gender", "en": [], "group": "Grammar"}
+{"id": "@neuter", "kind": "grammar", "label": "neuter gender", "en": [], "group": "Grammar"}
+{"id": "@first-person", "kind": "grammar", "label": "first person: I, we", "en": [], "group": "Grammar"}
+{"id": "@second-person", "kind": "grammar", "label": "second person: you", "en": [], "group": "Grammar"}
+{"id": "@third-person", "kind": "grammar", "label": "third person: he, she, it, they", "en": [], "group": "Grammar"}

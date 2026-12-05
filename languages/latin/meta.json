@@ -1,0 +1,24 @@
+{
+  "schema": "meta@1",
+  "id": "latin",
+  "name": "Latin",
+  "nativeName": "Lingua Latina",
+  "code": "lat",
+  "scripts": ["latin"],
+  "characterKeys": ["latin"],
+  "notes": "Classical Latin in the Latin alphabet, long vowels marked with macrons.",
+  "speech": "la",
+  "markers": {
+    "default": "before"
+  },
+  "cases": {
+    "@subject": "@nominative",
+    "@object": "@accusative",
+    "@possessive": "@genitive",
+    "@place": "@ablative",
+    "@direction": "@accusative",
+    "@until": "@accusative",
+    "from": "@ablative"
+  },
+  "order": "SOV"
+}

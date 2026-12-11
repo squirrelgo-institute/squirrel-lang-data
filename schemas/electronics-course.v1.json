@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/electronics-course.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/electronics-course.v1.json",
   "title": "electronics-course@1: one Electronics Learner course",
   "description": "electronics/<id>/course.json: lessons and practice for one electronics subject.",
   "type": "object",

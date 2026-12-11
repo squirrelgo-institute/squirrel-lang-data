@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/inflections.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/inflections.v1.json",
   "title": "inflections@1: one language's inflection tables",
   "description": "languages/<id>/inflections.jsonl. The first line is the header; every later line is one word (a lemma) with the forms it takes. A translator reads it both ways: a form found in text leads back to its lemma and features (行きました is go with @polite and @past), and a lemma with features leads to the form to write.",
   "type": "object",

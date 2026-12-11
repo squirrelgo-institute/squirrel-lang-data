@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/meaning.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/meaning.v1.json",
   "title": "meaning@1: the shared units of meaning",
   "description": "meaning/meanings.jsonl. The first line is the header; every later line is one unit of meaning, written once and language-neutral. Sentences, language columns and vocabulary links point at these ids.",
   "type": "object",

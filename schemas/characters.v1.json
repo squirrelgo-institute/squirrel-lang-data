@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/characters.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/characters.v1.json",
   "title": "characters@1: one script's character table",
   "description": "languages/<id>/characters/<script>.jsonl. The first line is the header, naming the language and the script; every later line is one character, in teaching order.",
   "type": "object",

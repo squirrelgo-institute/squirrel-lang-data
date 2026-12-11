@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/sentences.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/sentences.v1.json",
   "title": "sentences@1: the rows of the meaning matrix",
   "description": "meaning/sentences.jsonl. The first line is the header, listing the packs in order; every later line is one sentence: its model English, other natural English and the content meanings every language's rendering must carry.",
   "type": "object",

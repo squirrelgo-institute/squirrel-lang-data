@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/alphabet.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/alphabet.v1.json",
   "title": "alphabet@1: a script course for the SquirrelGo character apps",
   "description": "alphabets/<id>.json: one script's course for SquirrelGo Alphabets, Kana (hiragana, katakana) or Bopomofo (zhuyin): how it is shown and spoken, its lessons of characters in teaching order, and its articles.",
   "type": "object",

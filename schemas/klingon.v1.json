@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/klingon.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/klingon.v1.json",
   "title": "klingon@1: the pIqaD course for SquirrelGo Klingon",
   "description": "alphabets/klingon.json: the pIqaD letters and numerals in lessons, the sound of each letter, a few practice words, and the articles. pIqaD sits in the ConScript Unicode Registry's private-use code points (U+F8D0 to U+F8FF), so each letter is named by its romanization.",
   "type": "object",

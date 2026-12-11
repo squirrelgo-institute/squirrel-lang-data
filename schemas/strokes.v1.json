@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/strokes.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/strokes.v1.json",
   "title": "strokes@1: stroke order for one set of characters",
   "description": "strokes/<set>.jsonl. The first line is the header, naming the set, its box and its source; every later line is one character's strokes, in order, as SVG path data.",
   "type": "object",

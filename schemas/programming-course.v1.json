@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/programming-course.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/programming-course.v1.json",
   "title": "programming-course@1: one Programming Learner course",
   "description": "programming/<id>/course.json: lessons, keywords and practice for one language or track. Apps generate their JS packs from these files.",
   "type": "object",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/cjk-readings.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/cjk-readings.v1.json",
   "title": "cjk-readings@1: one tradition's readings of the shared Chinese characters",
   "description": "languages/<id>/characters/<tradition>.jsonl: kanji under japanese, hanzi under chinese, hanja under hangul. The first line is the header; every later line is one character, in teaching order. Every character must be in cjk/characters.jsonl.",
   "type": "object",

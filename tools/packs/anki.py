@@ -30,7 +30,7 @@ import sqlite3
 import tempfile
 import zipfile
 
-REPO = "https://github.com/squirelworks/squirrel-lang-data"
+REPO = "https://github.com/squirrelgo-institute/squirrel-lang-data"
 STAMP = 1700000000  # a fixed modification time, so exports are reproducible
 FIELDS = ["Word", "Reading", "Meaning", "Note", "Level", "Frequency"]
 CSS = """.card { font-family: sans-serif; font-size: 22px; text-align: center; }

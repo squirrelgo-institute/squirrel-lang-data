@@ -51,7 +51,7 @@ Content arrives one type at a time, so some folders don't exist yet.
 ## Using it from another repo
 
 ```
-git submodule add https://github.com/squirelworks/squirrel-lang-data data
+git submodule add https://github.com/squirrelgo-institute/squirrel-lang-data data
 git submodule update --init          # after cloning a repo that uses it
 ```
 
@@ -130,8 +130,8 @@ Every change goes through a pull request. See `AGENTS.md` and
 - `release-notes/`: one file per release; the newest one marked Draft collects
   what has merged since the last tag.
 - The platform roadmap is LanguageStudentDesk issue
-  [#199](https://github.com/squirelworks/LanguageStudentDesk/issues/199), and
-  its [`docs/HANDOFF.md`](https://github.com/squirelworks/LanguageStudentDesk/blob/main/docs/HANDOFF.md)
+  [#199](https://github.com/squirrelgo-institute/LanguageStudentDesk/issues/199), and
+  its [`docs/HANDOFF.md`](https://github.com/squirrelgo-institute/LanguageStudentDesk/blob/main/docs/HANDOFF.md)
   says what's in flight and on hold across all three repos. Its
-  [`docs/FUTURE-WORK.md`](https://github.com/squirelworks/LanguageStudentDesk/blob/main/docs/FUTURE-WORK.md)
+  [`docs/FUTURE-WORK.md`](https://github.com/squirrelgo-institute/LanguageStudentDesk/blob/main/docs/FUTURE-WORK.md)
   has the suggested order for what's next, known caveats and risks.

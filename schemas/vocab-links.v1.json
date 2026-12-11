@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/vocab-links.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/vocab-links.v1.json",
   "title": "vocab-links@1: which meaning units a language's vocabulary words carry",
   "description": "meaning/vocab-links/<language>.jsonl. The first line is the header; every later line links one word of languages/<language>/vocab.jsonl to the content meanings (meaning@1 ids) it carries, so vocabulary, translation and the meaning network share the same units. Lines follow the vocab file's order.",
   "type": "object",

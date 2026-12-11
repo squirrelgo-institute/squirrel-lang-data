@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/phrasings.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/phrasings.v1.json",
   "title": "phrasings@1: English that carries a meaning only next to others",
   "description": "meaning/phrasings.jsonl. Every line after the header lets English carry meaning m in a sentence that also has one of the with meanings: \"take\" carries go next to bus. With optional instead of en, English may leave m out in such a sentence.",
   "type": "object",

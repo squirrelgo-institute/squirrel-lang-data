@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/electronics-catalog.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/electronics-catalog.v1.json",
   "title": "electronics-catalog@1: Electronics Learner course list",
   "description": "electronics/catalog.json: every course id with display name, era, blurb, group and tags.",
   "type": "object",

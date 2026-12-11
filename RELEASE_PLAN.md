@@ -36,7 +36,7 @@ tags are never moved or reused, releases are never deleted.
       columns, Latin, Greek and Russian filled to every row, English
       contractions and `@partitive` (#105, #109), and the Syriac
       (Estrangela) alphabet (#106). LanguageStudentDesk
-      (squirelworks/LanguageStudentDesk#319) and squirrelator (squirelworks/squirrelator#49) both pin
+      (squirrelgo-institute/LanguageStudentDesk#319) and squirrelator (squirrelgo-institute/squirrelator#49) both pin
       this tag.
 
 ## Known caveats in v0.1.5
@@ -95,7 +95,7 @@ It's due when all of these hold and the owner says "release":
 - [ ] Pin-bump PRs in LanguageStudentDesk (with the `data-pin` label) and
       squirrelator, one each. The Desk's should also drop the 21 cleared
       kana/kanji entries from strokecheck `baseline.json`
-      (squirelworks/LanguageStudentDesk#188).
+      (squirrelgo-institute/LanguageStudentDesk#188).
 
 Open **few, sizeable PRs, one theme each, and merge them one after
 another**; batch several languages in one PR where the theme is the same.
@@ -106,12 +106,12 @@ Still PATCH-sized unless noted:
 
 - [x] Review the 22 Syriac strokes against a published primer (#129).
 - [x] Tifinagh ⴰ redraw (#131). Hangul ㅇ cleared on the Desk via
-      min_coverage (squirelworks/LanguageStudentDesk#326). Drop
+      min_coverage (squirrelgo-institute/LanguageStudentDesk#326). Drop
       kana/kanji and `tifinagh.ⴰ` from baseline on the pin bump
-      (squirelworks/LanguageStudentDesk#188).
+      (squirrelgo-institute/LanguageStudentDesk#188).
 - [ ] Recorded reviews (`REVIEW.md`) for the languages without one, and a
       dated entry for the new and filled columns (see `REVIEWING.md`;
-      squirelworks/LanguageStudentDesk#198). Mechanical-only entries now
+      squirrelgo-institute/LanguageStudentDesk#198). Mechanical-only entries now
       also cover Gujarati through Khmer (#128) and Amharic through Tibetan
       (#132).
 - [ ] Meaning-matrix columns: every language folder now has one (through
@@ -122,16 +122,16 @@ v0.2.0 (MINOR):
 
 - [ ] Programming courses and keyword maps (`programming/`), so the
       Programming Learner and squirrelator's code generators share them
-      (squirelworks/LanguageStudentDesk#195, #196). Schemas
+      (squirrelgo-institute/LanguageStudentDesk#195, #196). Schemas
       (`programming-course@1`, `programming-catalog@1`), `programming/catalog.json`
       and a pilot `programming/slick/` course start the move; remaining courses
       follow a few per PR.
 - [ ] Character variants (`variants/`) from Unihan, with traditional and
-      simplified Chinese linked both ways (squirelworks/LanguageStudentDesk#200).
+      simplified Chinese linked both ways (squirrelgo-institute/LanguageStudentDesk#200).
 - [ ] The first regional variety end to end: Cantonese (Jyutping)
-      (squirelworks/LanguageStudentDesk#200).
+      (squirrelgo-institute/LanguageStudentDesk#200).
 - [ ] Serto and Madnhaya Syriac shapes, after the Estrangela review
-      (squirelworks/LanguageStudentDesk#201).
+      (squirrelgo-institute/LanguageStudentDesk#201).
 
 After each tag: one pin-bump PR in LanguageStudentDesk (with the `data-pin`
 label), then one in squirrelator.

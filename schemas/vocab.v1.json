@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/vocab.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/vocab.v1.json",
   "title": "vocab@1: a language's vocabulary decks",
   "description": "languages/<id>/vocab.jsonl. The first line is the header, naming the language and its decks in teaching order; every later line is one word, in teaching order within its deck.",
   "type": "object",

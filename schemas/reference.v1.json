@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/squirelworks/squirrel-lang-data/schemas/reference.v1.json",
+  "$id": "https://github.com/squirrelgo-institute/squirrel-lang-data/schemas/reference.v1.json",
   "title": "reference@1: a language's reference cards",
   "description": "languages/<id>/reference.json: cards for the Reference Learner. In body, example sentences and table cells, {braces} mark a highlight.",
   "type": "object",
